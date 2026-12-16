@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Vural Selçuk Çınar | Orthodontics Antalya</title>
+<meta name="description" content="Dr. Vural Selçuk Çınar - Antalya'da modern ortodonti ve gülüş tasarımı.">
+<style>
+:root {
+  --navy:#163653;
+  --blue:#4c9bc2;
+  --pale:#eaf4f8;
+  --ink:#233746;
+  --muted:#71818c;
+  --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;border-bottom:1px solid #e9eff2;background:#fff}
+.logo{font-size:19px;font-weight:700;color:var(--navy);letter-spacing:.5px}
+.logo small{display:block;font-size:10px;letter-spacing:3px;color:var(--blue);font-weight:500}
+nav{display:flex;align-items:center;gap:27px}
+nav a{color:var(--ink);text-decoration:none;font-size:13px}
+.lang{border:1px solid #dce7ec;padding:8px 12px;border-radius:7px;background:white;color:var(--navy)}
+.hero{min-height:610px;background:linear-gradient(100deg,#edf6fa 0%,#edf6fa 48%,#dcecf3 100%);display:grid;grid-template-columns:1.05fr .95fr;align-items:center;padding:65px 9%;gap:45px}
+.eyebrow{color:var(--blue);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(42px,5vw,65px);line-height:1.12;color:var(--navy);margin:20px 0}
+.hero p{max-width:480px;color:#637784;font-size:16px}
+.btn{display:inline-block;margin-top:28px;padding:14px 25px;background:var(--navy);color:#fff;text-decoration:none;border-radius:5px;font-size:13px}
+.hero-art{height:420px;border-radius:180px 180px 12px 12px;background:linear-gradient(145deg,#c4dce7,#edf5f8);display:flex;align-items:center;justify-content:center;color:#547b91;text-align:center;padding:30px}
+.hero-art span{font-size:13px;letter-spacing:2px}
+section{padding:90px 9%}
+.section-label{font-size:11px;color:var(--blue);letter-spacing:3px;text-transform:uppercase;font-weight:bold}
+h2{font-size:36px;color:var(--navy);line-height:1.2;margin:12px 0 22px}
+.intro{max-width:650px;color:var(--muted)}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:center}
+.doctor-image{height:390px;border-radius:8px;background:var(--pale);display:flex;align-items:center;justify-content:center;color:#6d8999;text-align:center;padding:25px}
+.doctor-copy p{color:var(--muted);margin-bottom:15px}
+.treatments{background:#f6fafc}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.card{background:white;border:1px solid #e8eff2;border-radius:8px;padding:27px;min-height:175px}
+.card .number{font-size:12px;color:var(--blue);letter-spacing:2px}
+.card h3{color:var(--navy);font-size:18px;margin:15px 0 8px}
+.card p{font-size:13px;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}
+.gallery div{height:190px;border-radius:8px;background:var(--pale);display:flex;align-items:center;justify-content:center;color:#6d8999;font-size:13px;text-align:center;padding:15px}
+.future{background:var(--navy);color:white}
+.future h2{color:white}
+.future .section-label{color:#9ed3ed}
+.future .intro{color:#c5d7e2}
+.future-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}
+.future-item{border:1px solid #456078;border-radius:8px;padding:23px}
+.future-item h3{font-size:16px;margin-bottom:8px}
+.future-item p{font-size:13px;color:#c5d7e2}
+.contact-placeholder{background:#f5f9fb;text-align:center}
+footer{padding:25px 9%;background:#102b42;color:#c4d4df;font-size:12px;display:flex;justify-content:space-between}
+@media(max-width:760px){
+ header{padding:0 5%;height:70px}
+ nav{gap:10px}nav a{display:none}
+ .hero{grid-template-columns:1fr;padding:65px 7%;gap:30px}
+ .hero-art{height:260px}
+ section{padding:65px 7%}
+ .about{grid-template-columns:1fr;gap:30px}
+ .doctor-image{height:280px}
+ .cards,.future-grid{grid-template-columns:1fr}
+ .gallery{grid-template-columns:1fr 1fr}
+ h2{font-size:30px}
+ footer{gap:10px;flex-direction:column}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">VURAL SELÇUK ÇINAR<small>ORTHODONTICS · ANTALYA</small></div>
+  <nav>
+    <a href="#about" data-i="about">Doktorumuz</a>
+    <a href="#treatments" data-i="treatments">Tedaviler</a>
+    <a href="#clinic" data-i="clinic">Kliniğimiz</a>
+    <a href="#contact" data-i="contact">İletişim</a>
+    <select class="lang" id="language" aria-label="Language">
+      <option value="tr">TR</option>
+      <option value="en">EN</option>
+      <option value="ru">RU</option>
+      <option value="de">DE</option>
+    </select>
+  </nav>
+</header>
+
+<main>
+<div class="hero">
+  <div>
+    <div class="eyebrow" data-i="eyebrow">ANTALYA · ORTODONTİ</div>
+    <h1 data-i="headline">Sağlıklı gülüşler, özgüvenli yarınlar.</h1>
+    <p data-i="heroText">Modern ortodonti yaklaşımıyla kişiye özel tedavi ve sağlıklı gülüşler için profesyonel bir yolculuk.</p>
+    <a class="btn" href="#about" data-i="discover">Doktorumuzu tanıyın</a>
+  </div>
+  <div class="hero-art"><span>CLINIC PHOTOGRAPH<br>TO BE ADDED</span></div>
+</div>
+
+<section class="about" id="about">
+  <div class="doctor-image">DOCTOR PORTRAIT<br>TO BE ADDED</div>
+  <div class="doctor-copy">
+    <div class="section-label" data-i="doctorLabel">UZMANLIK VE DENEYİM</div>
+    <h2 data-i="doctorTitle">Dr. Vural Selçuk Çınar</h2>
+    <p data-i="doctorText">Ortodonti alanındaki akademik eğitimi ve klinik deneyimiyle Antalya'da hastalarına hizmet vermektedir.</p>
+    <p data-i="doctorEdu">Hacettepe Üniversitesi Diş Hekimliği Fakültesi mezunu. Ortodonti uzmanlık eğitimini Hacettepe Üniversitesi'nde tamamlamıştır.</p>
+  </div>
+</section>
+
+<section class="treatments" id="treatments">
+  <div class="section-label" data-i="treatmentLabel">TEDAVİLER</div>
+  <h2 data-i="treatmentTitle">Ortodontik çözümler</h2>
+  <p class="intro" data-i="treatmentIntro">Her gülüş kendine özgüdür. Tedavi seçeneklerini hastanın ihtiyaçlarına göre değerlendirmek önemlidir.</p>
+  <div class="cards">
+    <article class="card"><div class="number">01</div><h3 data-i="t1">Çocuk Ortodontisi</h3><p data-i="td1">Çocukluk döneminde ortodontik gelişimin değerlendirilmesi.</p></article>
+    <article class="card"><div class="number">02</div><h3 data-i="t2">Yetişkin Ortodontisi</h3><p data-i="td2">Yetişkinler için kişiye özel ortodontik tedavi seçenekleri.</p></article>
+    <article class="card"><div class="number">03</div><h3 data-i="t3">Şeffaf Plak Tedavisi</h3><p data-i="td3">Şeffaf plaklarla dişlerin düzeltilmesine yönelik seçenekler.</p></article>
+    <article class="card"><div class="number">04</div><h3 data-i="t4">Diş Teli Tedavisi</h3><p data-i="td4">Farklı ortodontik apareylerle tedavi yaklaşımları.</p></article>
+    <article class="card"><div class="number">05</div><h3 data-i="t5">Çene Problemleri</h3><p data-i="td5">Çene ilişkilerinin ve kapanış bozukluklarının değerlendirilmesi.</p></article>
+    <article class="card"><div class="number">06</div><h3 data-i="t6">Diğer Ortodontik Tedaviler</h3><p data-i="td6">Kişiye özel değerlendirme ve tedavi planlaması.</p></article>
+  </div>
+</section>
+
+<section id="clinic">
+  <div class="section-label" data-i="clinicLabel">KLİNİĞİMİZ</div>
+  <h2 data-i="clinicTitle">Modern bakım, kişisel yaklaşım.</h2>
+  <p class="intro" data-i="clinicIntro">Klinik fotoğrafları ve tedavi ortamına ait görseller burada yer alacak.</p>
+  <div class="gallery">
+    <div>CLINIC PHOTO 01</div><div>CLINIC PHOTO 02</div><div>CLINIC PHOTO 03</div>
+  </div>
+</section>
+
+<section class="future">
+  <div class="section-label" data-i="futureLabel">GELECEK AŞAMALAR</div>
+  <h2 data-i="futureTitle">Dijital klinik deneyimi</h2>
+  <p class="intro" data-i="futureIntro">Bu demo için planlanan, ilerleyen aşamalarda geliştirilebilecek özellikler.</p>
+  <div class="future-grid">
+    <div class="future-item"><h3 data-i="f1">WhatsApp AI Asistanı</h3><p data-i="fd1">Çok dilli otomatik hasta bilgilendirme ve mesaj yanıtlama.</p></div>
+    <div class="future-item"><h3 data-i="f2">Online Randevu</h3><p data-i="fd2">Uygun randevu saatlerini görüntüleme ve talep oluşturma.</p></div>
+    <div class="future-item"><h3 data-i="f3">Akıllı Hasta İletişimi</h3><p data-i="fd3">Sık sorulara yanıt ve tedavi öncesi bilgilendirme.</p></div>
+  </div>
+</section>
+
+<section class="contact-placeholder" id="contact">
+  <div class="section-label" data-i="contactLabel">İLETİŞİM</div>
+  <h2 data-i="contactTitle">İletişim alanı</h2>
+  <p class="intro" style="margin:auto" data-i="contactText">Bu bölüm klinik tarafından onaylanan iletişim bilgileriyle daha sonra tamamlanacaktır.</p>
+</section>
+</main>
+<footer><span>© 2026 Vural Selçuk Çınar Orthodontics</span><span>Antalya, Türkiye</span></footer>
+
+<script>
+const translations = {
+tr:{
+about:"Doktorumuz",treatments:"Tedaviler",clinic:"Kliniğimiz",contact:"İletişim",
+eyebrow:"ANTALYA · ORTODONTİ",headline:"Sağlıklı gülüşler, özgüvenli yarınlar.",heroText:"Modern ortodonti yaklaşımıyla kişiye özel tedavi ve sağlıklı gülüşler için profesyonel bir yolculuk.",discover:"Doktorumuzu tanıyın",
+doctorLabel:"UZMANLIK VE DENEYİM",doctorTitle:"Dr. Vural Selçuk Çınar",doctorText:"Ortodonti alanındaki akademik eğitimi ve klinik deneyimiyle Antalya'da hastalarına hizmet vermektedir.",doctorEdu:"Hacettepe Üniversitesi Diş Hekimliği Fakültesi mezunu. Ortodonti uzmanlık eğitimini Hacettepe Üniversitesi'nde tamamlamıştır.",
+treatmentLabel:"TEDAVİLER",treatmentTitle:"Ortodontik çözümler",treatmentIntro:"Her gülüş kendine özgüdür. Tedavi seçeneklerini hastanın ihtiyaçlarına göre değerlendirmek önemlidir.",
+t1:"Çocuk Ortodontisi",td1:"Çocukluk döneminde ortodontik gelişimin değerlendirilmesi.",t2:"Yetişkin Ortodontisi",td2:"Yetişkinler için kişiye özel ortodontik tedavi seçenekleri.",t3:"Şeffaf Plak Tedavisi",td3:"Şeffaf plaklarla dişlerin düzeltilmesine yönelik seçenekler.",t4:"Diş Teli Tedavisi",td4:"Farklı ortodontik apareylerle tedavi yaklaşımları.",t5:"Çene Problemleri",td5:"Çene ilişkilerinin ve kapanış bozukluklarının değerlendirilmesi.",t6:"Diğer Ortodontik Tedaviler",td6:"Kişiye özel değerlendirme ve tedavi planlaması.",
+clinicLabel:"KLİNİĞİMİZ",clinicTitle:"Modern bakım, kişisel yaklaşım.",clinicIntro:"Klinik fotoğrafları ve tedavi ortamına ait görseller burada yer alacak.",
+futureLabel:"GELECEK AŞAMALAR",futureTitle:"Dijital klinik deneyimi",futureIntro:"Bu demo için planlanan, ilerleyen aşamalarda geliştirilebilecek özellikler.",f1:"WhatsApp AI Asistanı",fd1:"Çok dilli otomatik hasta bilgilendirme ve mesaj yanıtlama.",f2:"Online Randevu",fd2:"Uygun randevu saatlerini görüntüleme ve talep oluşturma.",f3:"Akıllı Hasta İletişimi",fd3:"Sık sorulara yanıt ve tedavi öncesi bilgilendirme.",
+contactLabel:"İLETİŞİM",contactTitle:"İletişim alanı",contactText:"Bu bölüm klinik tarafından onaylanan iletişim bilgileriyle daha sonra tamamlanacaktır."
+},
+en:{
+about:"The Doctor",treatments:"Treatments",clinic:"Our Clinic",contact:"Contact",
+eyebrow:"ANTALYA · ORTHODONTICS",headline:"Healthy smiles. Confident futures.",heroText:"A professional journey towards healthy smiles through modern orthodontics and personalized care.",discover:"Meet the doctor",
+doctorLabel:"EXPERTISE & EXPERIENCE",doctorTitle:"Dr. Vural Selçuk Çınar",doctorText:"Providing orthodontic care in Antalya, supported by academic training and clinical experience.",doctorEdu:"Graduate of Hacettepe University Faculty of Dentistry. Completed orthodontic specialty training at Hacettepe University.",
+treatmentLabel:"TREATMENTS",treatmentTitle:"Orthodontic solutions",treatmentIntro:"Every smile is unique. Treatment options should be considered according to individual needs.",
+t1:"Children's Orthodontics",td1:"Evaluation of orthodontic development during childhood.",t2:"Adult Orthodontics",td2:"Personalized orthodontic treatment options for adults.",t3:"Clear Aligners",td3:"Options for teeth alignment using clear aligners.",t4:"Braces",td4:"Treatment approaches using different orthodontic appliances.",t5:"Jaw Problems",td5:"Evaluation of jaw relationships and bite problems.",t6:"Other Treatments",td6:"Individual assessment and treatment planning.",
+clinicLabel:"OUR CLINIC",clinicTitle:"Modern care, personal approach.",clinicIntro:"Clinic and treatment environment photographs will be added here.",
+futureLabel:"COMING NEXT",futureTitle:"A digital clinic experience",futureIntro:"Features planned for future development beyond this demo.",f1:"WhatsApp AI Assistant",fd1:"Multilingual patient information and automated replies.",f2:"Online Appointments",fd2:"View available appointment times and submit requests.",f3:"Smart Patient Communication",fd3:"Answers to common questions and pre-treatment information.",
+contactLabel:"CONTACT",contactTitle:"Contact section",contactText:"This section will be completed later with clinic-approved contact details."
+},
+ru:{
+about:"О враче",treatments:"Лечение",clinic:"Клиника",contact:"Контакты",
+eyebrow:"АНТАЛИЯ · ОРТОДОНТИЯ",headline:"Здоровая улыбка — уверенное будущее.",heroText:"Современная ортодонтия и индивидуальный подход к здоровой улыбке.",discover:"Познакомиться с врачом",
+doctorLabel:"ОПЫТ И КВАЛИФИКАЦИЯ",doctorTitle:"Д-р Вурал Сельчук Чынар",doctorText:"Оказывает ортодонтическую помощь в Анталии, опираясь на академическую подготовку и клинический опыт.",doctorEdu:"Окончил стоматологический факультет Университета Хаджеттепе. Специализацию по ортодонтии прошёл в Университете Хаджеттепе.",
+treatmentLabel:"ЛЕЧЕНИЕ",treatmentTitle:"Ортодонтические решения",treatmentIntro:"Каждая улыбка уникальна. Варианты лечения подбираются с учётом индивидуальных потребностей.",
+t1:"Детская ортодонтия",td1:"Оценка развития зубочелюстной системы в детстве.",t2:"Ортодонтия для взрослых",td2:"Индивидуальные варианты ортодонтического лечения взрослых.",t3:"Прозрачные элайнеры",td3:"Выравнивание зубов с помощью прозрачных кап.",t4:"Брекеты",td4:"Лечение с использованием различных ортодонтических аппаратов.",t5:"Проблемы прикуса",td5:"Оценка соотношения челюстей и нарушений прикуса.",t6:"Другие виды лечения",td6:"Индивидуальная оценка и планирование лечения.",
+clinicLabel:"НАША КЛИНИКА",clinicTitle:"Современный уход, индивидуальный подход.",clinicIntro:"Здесь будут размещены фотографии клиники и лечебных кабинетов.",
+futureLabel:"СЛЕДУЮЩИЕ ЭТАПЫ",futureTitle:"Цифровой опыт клиники",futureIntro:"Функции, запланированные для следующих этапов разработки.",f1:"AI-ассистент WhatsApp",fd1:"Многоязычные ответы и автоматическое информирование пациентов.",f2:"Онлайн-запись",fd2:"Просмотр свободного времени и отправка запроса на запись.",f3:"Умная связь с пациентами",fd3:"Ответы на частые вопросы и информация перед лечением.",
+contactLabel:"КОНТАКТЫ",contactTitle:"Раздел контактов",contactText:"Раздел будет дополнен контактными данными после согласования с клиникой."
+},
+de:{
+about:"Der Arzt",treatments:"Behandlungen",clinic:"Unsere Klinik",contact:"Kontakt",
+eyebrow:"ANTALYA · KIEFERORTHOPÄDIE",headline:"Gesunde Lächeln. Selbstbewusste Zukunft.",heroText:"Moderne Kieferorthopädie und individuelle Betreuung für ein gesundes Lächeln.",discover:"Lernen Sie den Arzt kennen",
+doctorLabel:"ERFAHRUNG & EXPERTISE",doctorTitle:"Dr. Vural Selçuk Çınar",doctorText:"Bietet kieferorthopädische Behandlungen in Antalya auf Grundlage akademischer Ausbildung und klinischer Erfahrung an.",doctorEdu:"Absolvent der Zahnmedizinischen Fakultät der Hacettepe-Universität. Fachausbildung in Kieferorthopädie an der Hacettepe-Universität.",
+treatmentLabel:"BEHANDLUNGEN",treatmentTitle:"Kieferorthopädische Lösungen",treatmentIntro:"Jedes Lächeln ist einzigartig. Die Behandlung wird individuell abgestimmt.",
+t1:"Kinderkieferorthopädie",td1:"Beurteilung der kieferorthopädischen Entwicklung im Kindesalter.",t2:"Kieferorthopädie für Erwachsene",td2:"Individuelle Behandlungsmöglichkeiten für Erwachsene.",t3:"Transparente Aligner",td3:"Zahnkorrektur mit transparenten Alignern.",t4:"Zahnspangen",td4:"Behandlungsansätze mit verschiedenen kieferorthopädischen Apparaturen.",t5:"Kieferprobleme",td5:"Beurteilung von Kieferrelationen und Bissfehlstellungen.",t6:"Weitere Behandlungen",td6:"Individuelle Untersuchung und Behandlungsplanung.",
+clinicLabel:"UNSERE KLINIK",clinicTitle:"Moderne Betreuung, persönlicher Ansatz.",clinicIntro:"Fotos der Klinik und der Behandlungsräume werden hier ergänzt.",
+futureLabel:"NÄCHSTE SCHRITTE",futureTitle:"Das digitale Klinikerlebnis",futureIntro:"Funktionen für spätere Entwicklungsphasen.",f1:"WhatsApp-KI-Assistent",fd1:"Mehrsprachige Patienteninformation und automatische Antworten.",f2:"Online-Terminbuchung",fd2:"Freie Termine ansehen und Anfragen senden.",f3:"Intelligente Patientenkommunikation",fd3:"Antworten auf häufige Fragen und Informationen vor der Behandlung.",
+contactLabel:"KONTAKT",contactTitle:"Kontaktbereich",contactText:"Dieser Bereich wird später mit von der Klinik bestätigten Kontaktdaten ergänzt."
+}
+};
+document.getElementById("language").addEventListener("change",function(){
+ const lang=translations[this.value];
+ document.documentElement.lang=this.value;
+ document.querySelectorAll("[data-i]").forEach(el=>{
+  const key=el.getAttribute("data-i");
+  if(lang[key]) el.textContent=lang[key];
+ });
+});
+</script>
+</body>
+</html>
