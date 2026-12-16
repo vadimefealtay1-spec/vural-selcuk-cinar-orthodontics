@@ -3,95 +3,110 @@
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Dr. V. Selçuk Çınar – Antalya ortodonti kliniği. Çocuk ve yetişkin ortodontisi, şeffaf plak ve diş teli tedavileri.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dr. V. Selçuk Çınar — Antalya'da kişiye özel ortodonti ve gülüş tasarımı.">
 <title>Dr. V. Selçuk Çınar | Orthodontics Antalya</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#142d43;--blue:#527d91;--cream:#f6f5f0;--ink:#243440;--muted:#71818b;--white:#fff}
+:root{--navy:#142d43;--blue:#6b9eae;--pale:#eaf3f5;--cream:#f8f7f3;--ink:#263746;--muted:#71818c;--white:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;line-height:1.7}
 a{text-decoration:none;color:inherit}
-header{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid #edf0ef}
-.logo{font-family:'Playfair Display',serif;font-size:22px;color:var(--navy);line-height:1.1}
-.logo small{display:block;font-family:'DM Sans';font-size:9px;letter-spacing:3px;color:var(--blue);margin-top:5px}
-nav{display:flex;align-items:center;gap:25px}
+button,select{font:inherit}
+header{height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#fff;position:sticky;top:0;z-index:50;border-bottom:1px solid #e9eff0}
+.logo{font-weight:700;color:var(--navy);font-size:19px;letter-spacing:1px;line-height:1.2}
+.logo span{display:block;font-size:9px;color:var(--blue);letter-spacing:4px;margin-top:6px}
+nav{display:flex;align-items:center;gap:27px}
 nav a{font-size:13px;color:#344754;transition:.25s}
 nav a:hover{color:var(--blue)}
-.lang{border:1px solid #dce4e6;border-radius:30px;padding:9px 12px;background:white;color:var(--navy);font:inherit;font-size:12px}
-.hero{min-height:650px;background:linear-gradient(90deg,rgba(13,35,52,.78),rgba(13,35,52,.12)),url('doctor-treatment.jpg') center 38%/cover;display:flex;align-items:center;padding:80px 10%;color:white}
-.hero-content{max-width:620px;animation:rise 1s ease}
-.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#d3e3e8;margin-bottom:22px}
+.lang{border:1px solid #dce6e8;border-radius:25px;padding:9px 12px;background:white;color:var(--navy);font-size:12px}
+.menu{display:none;background:none;border:0;font-size:25px;color:var(--navy)}
+.hero{min-height:650px;background:linear-gradient(90deg,rgba(13,35,52,.80),rgba(13,35,52,.24)),url('doctor-treatment.jpg') center 42%/cover;display:flex;align-items:center;padding:8% 9%;color:white}
+.hero-content{max-width:650px;animation:rise 1s ease}
+.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#d3e8e8;margin-bottom:22px}
 h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}
 h1{font-size:clamp(42px,6vw,76px);line-height:1.08;margin-bottom:24px}
 .hero p{font-size:17px;max-width:490px;color:#edf3f4}
 .btn{display:inline-block;margin-top:32px;padding:14px 25px;border:1px solid rgba(255,255,255,.7);border-radius:3px;color:white;font-size:13px;transition:.3s}
 .btn:hover{background:white;color:var(--navy)}
-.section{padding:105px 9%}
-.section-label{font-size:11px;letter-spacing:3px;color:var(--blue);text-transform:uppercase;margin-bottom:15px}
-.section h2{font-size:clamp(32px,4vw,49px);color:var(--navy);line-height:1.2;margin-bottom:22px}
-.intro{max-width:690px;color:#687780;font-size:16px}
-.about{background:var(--cream);display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.about img{width:100%;height:540px;object-fit:cover;border-radius:3px;box-shadow:20px 20px 0 #e4e9e6}
-.about-copy p{margin:17px 0;color:#687780}
-.credentials{display:flex;gap:30px;margin-top:30px;flex-wrap:wrap}
-.credential strong{display:block;font-family:'Playfair Display';font-size:28px;color:var(--navy)}
-.credential span{font-size:12px;color:var(--muted)}
-.services{background:#fff}
-.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:45px}
-.service{padding:32px 27px;background:#f7f8f6;border:1px solid #edf0ed;transition:.35s;min-height:225px}
-.service:hover{transform:translateY(-7px);background:#edf3f2;box-shadow:0 15px 35px #142d4310}
-.service .num{font-size:12px;color:var(--blue);letter-spacing:2px}
-.service h3{font-size:23px;color:var(--navy);margin:20px 0 12px}
-.service p{font-size:14px;color:#71818b}
-.feature{background:var(--navy);color:white;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:60px}
-.feature h2{color:white}
-.feature p{color:#d3dfe4;max-width:520px}
-.feature img{width:100%;height:430px;object-fit:cover}
-.gallery{background:var(--cream)}
-.gallery-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:15px;margin-top:40px}
-.gallery-grid img{width:100%;height:300px;object-fit:cover;transition:.4s}
-.gallery-grid img:hover{transform:scale(1.02)}
-.education{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.education p{color:#71818b;margin:15px 0}
-.education img{width:100%;height:390px;object-fit:cover}
-.note{background:#f5f7f5;padding:28px;border-left:3px solid var(--blue);margin-top:25px;color:#62727b;font-size:14px}
-footer{background:#102638;color:#dce5e9;padding:40px 9%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-footer .logo{color:white}
-footer p{font-size:12px;color:#aebdc5}
+section{padding:105px 9%}
+.section-label{font-size:11px;letter-spacing:3px;color:var(--blue);font-weight:700;text-transform:uppercase;margin-bottom:17px}
+h2{font-size:clamp(34px,4vw,51px);line-height:1.2;color:var(--navy);margin-bottom:24px}
+.intro{max-width:650px;color:var(--muted);font-size:15px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center}
+.photo-frame{height:520px;overflow:hidden;border-radius:3px;background:var(--pale)}
+.photo-frame img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.photo-frame:hover img{transform:scale(1.04)}
+.about-copy p{color:var(--muted);font-size:15px;margin:15px 0}
+.signature{margin-top:28px;color:var(--navy);font-family:'Playfair Display',serif;font-size:22px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:35px}
+.stat{border-top:1px solid #dbe5e7;padding-top:17px}
+.stat strong{display:block;color:var(--navy);font-family:'Playfair Display',serif;font-size:27px}
+.stat span{font-size:11px;color:var(--muted)}
+.services{background:var(--cream)}
+.center{text-align:center;margin:0 auto 55px;max-width:680px}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service-card{background:#fff;padding:0 0 28px;transition:.35s;border:1px solid #edf0ed;overflow:hidden}
+.service-card:hover{transform:translateY(-7px);box-shadow:0 18px 45px #203d4b12}
+.service-card img{width:100%;height:220px;object-fit:cover;display:block}
+.service-card .inside{padding:24px 23px 0}
+.service-card .number{font-size:11px;letter-spacing:2px;color:var(--blue)}
+.service-card h3{font-size:23px;color:var(--navy);margin:10px 0}
+.service-card p{font-size:13px;color:var(--muted)}
+.clinic{background:var(--pale)}
+.clinic-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.clinic-image{height:450px;overflow:hidden}
+.clinic-image img{width:100%;height:100%;object-fit:cover}
+.clinic-copy p{color:#607582;font-size:15px;margin-bottom:18px}
+.clinic-points{margin-top:25px;display:grid;gap:15px}
+.clinic-point{display:flex;gap:14px;align-items:flex-start}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--blue);margin-top:9px;flex-shrink:0}
+.clinic-point strong{display:block;color:var(--navy);font-size:14px}
+.clinic-point span{font-size:12px;color:var(--muted)}
+.gallery{padding-bottom:110px}
+.gallery-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:15px;height:340px}
+.gallery-grid img{width:100%;height:100%;object-fit:cover}
+.gallery-grid img:first-child{grid-row:span 1}
+.contact-empty{min-height:35px;padding:0 9%}
+footer{padding:30px 9%;background:var(--navy);color:#dce7eb;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12px}
+footer span{color:#a9c5cf}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
 @keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:850px){
 header{padding:0 5%;height:72px}
-nav{gap:12px}
-nav a{display:none}
-.hero{min-height:570px;padding:65px 7%}
-.section{padding:75px 7%}
-.about,.feature,.education{grid-template-columns:1fr;gap:35px}
-.about img{height:420px}
+.menu{display:block}
+nav{display:none;position:absolute;top:72px;left:0;right:0;background:white;padding:25px 7%;flex-direction:column;align-items:flex-start;gap:20px;border-bottom:1px solid #eee}
+nav.open{display:flex}
+.hero{min-height:590px;padding:12% 7%;background-position:58% center}
+section{padding:75px 7%}
+.about,.clinic-grid{grid-template-columns:1fr;gap:35px}
+.photo-frame{height:420px}
 .service-grid{grid-template-columns:1fr 1fr}
-.gallery-grid{grid-template-columns:1fr 1fr}
-.gallery-grid img:first-child{grid-column:span 2}
+.gallery-grid{height:260px}
 }
-@media(max-width:520px){
-.logo{font-size:18px}
-.service-grid,.gallery-grid{grid-template-columns:1fr}
-.gallery-grid img:first-child{grid-column:auto}
-.gallery-grid img{height:260px}
-.hero{min-height:540px}
-.about img{height:350px}
-.feature img{height:300px}
+@media(max-width:560px){
+.logo{font-size:16px}
+.hero{min-height:560px}
+.hero p{font-size:15px}
+.service-grid{grid-template-columns:1fr}
+.service-card img{height:235px}
+.stats{gap:10px}
+.stat strong{font-size:22px}
+.gallery-grid{grid-template-columns:1fr 1fr;height:220px}
+.gallery-grid img:last-child{display:none}
+footer{padding:25px 7%}
 }
 </style>
 </head>
 <body>
+
 <header>
-<a class="logo" href="#home">Dr. V. Selçuk Çınar<small>ORTHODONTICS · ANTALYA</small></a>
-<nav>
-<a href="#home" data-i="navHome">Anasayfa</a>
+<a class="logo" href="#home">VURAL SELÇUK ÇINAR<span>ORTHODONTICS · ANTALYA</span></a>
+<button class="menu" id="menuBtn" aria-label="Menu">☰</button>
+<nav id="nav">
 <a href="#about" data-i="navAbout">Doktorumuz</a>
 <a href="#services" data-i="navServices">Tedaviler</a>
 <a href="#clinic" data-i="navClinic">Kliniğimiz</a>
@@ -106,123 +121,144 @@ nav a{display:none}
 <section class="hero" id="home">
 <div class="hero-content">
 <div class="eyebrow" data-i="heroEyebrow">ANTALYA · ORTODONTİ</div>
-<h1 data-i="heroTitle">Sağlıklı bir gülüş, özgüvenle başlar.</h1>
-<p data-i="heroText">Her yaşa özel ortodontik çözümler ve kişiye özel tedavi yaklaşımlarıyla gülüşünüzün doğal uyumunu keşfedin.</p>
-<a class="btn" href="#about" data-i="heroButton">Kliniğimizi keşfedin</a>
+<h1 data-i="heroTitle">Sağlıklı gülüşler, özgüvenli yarınlar.</h1>
+<p data-i="heroText">Modern ortodonti yaklaşımıyla kişiye özel tedavi ve sağlıklı gülüşler için profesyonel bir yolculuk.</p>
+<a class="btn" href="#about" data-i="heroButton">Doktorumuzu tanıyın</a>
 </div>
 </section>
 
-<section class="section about reveal" id="about">
-<img src="doctor-portrait.jpg" alt="Dr. V. Selçuk Çınar">
-<div class="about-copy">
-<div class="section-label" data-i="aboutLabel">DOKTORUMUZ</div>
-<h2 data-i="aboutTitle">Dr. V. Selçuk Çınar</h2>
-<p data-i="aboutText">1975 yılında Ankara'da doğdum. İlkokulu Edirne Şehit Asım İlkokulunda, ortaokul ve liseyi İstanbul Nişantaşı Anadolu Lisesinde okudum. 1993 yılında girdiğim Hacettepe Üniversitesi Diş Hekimliği Fakültesini 1998 yılında bitirdim.</p>
-<p data-i="aboutText2">2000 yılında Hacettepe Üniversitesi Diş Hekimliği Fakültesi Ortodonti Anabilim Dalında başladığım ortodonti ihtisasımı 2006 yılında tamamladım. Halen Antalya'da kendi ortodonti kliniğimde çalışmaktayım.</p>
-<div class="credentials">
-<div class="credential"><strong>1998</strong><span data-i="degree">Diş Hekimliği Mezuniyeti</span></div>
-<div class="credential"><strong>2006</strong><span data-i="specialty">Ortodonti Uzmanlığı</span></div>
+<section class="about" id="about">
+<div class="photo-frame reveal"><img src="doctor-portrait.jpg" alt="Dr. V. Selçuk Çınar"></div>
+<div class="about-copy reveal">
+<div class="section-label" data-i="aboutLabel">DENEYİM VE UZMANLIK</div>
+<h2 data-i="aboutTitle">Gülüşünüz için deneyim ve özen.</h2>
+<p data-i="aboutText">Dr. V. Selçuk Çınar, ortodonti alanındaki akademik eğitimi ve klinik deneyimiyle çocuk ve yetişkin hastalar için kişiye özel tedavi yaklaşımları sunmaktadır.</p>
+<p data-i="aboutText2">1998 yılında Hacettepe Üniversitesi Diş Hekimliği Fakültesi'nden mezun olmuş, ortodonti uzmanlık eğitimini Hacettepe Üniversitesi'nde tamamlamıştır. Antalya'daki kliniğinde çalışmalarını sürdürmektedir.</p>
+<div class="signature">Dr. V. Selçuk Çınar</div>
+<div class="stats">
+<div class="stat"><strong>1998</strong><span data-i="stat1">Diş hekimliği mezuniyeti</span></div>
+<div class="stat"><strong>2006</strong><span data-i="stat2">Uzmanlık eğitimi</span></div>
+<div class="stat"><strong>Antalya</strong><span data-i="stat3">Kliniğimiz</span></div>
 </div>
 </div>
 </section>
 
-<section class="section services reveal" id="services">
-<div class="section-label" data-i="serviceLabel">TEDAVİ YAKLAŞIMLARIMIZ</div>
-<h2 data-i="serviceTitle">Her gülüş için doğru yaklaşım</h2>
-<p class="intro" data-i="serviceIntro">Ortodontik ihtiyaçlar kişiden kişiye değişir. Tedavi planı, muayene ve kişisel ihtiyaçlar doğrultusunda belirlenir.</p>
+<section class="services" id="services">
+<div class="center reveal">
+<div class="section-label" data-i="serviceLabel">TEDAVİ YAKLAŞIMIMIZ</div>
+<h2 data-i="serviceTitle">Her gülüş kendine özgüdür.</h2>
+<p class="intro" data-i="serviceIntro">Ortodontik değerlendirme, ihtiyaçların anlaşılması ve kişiye özel tedavi planlamasıyla başlar.</p>
+</div>
 <div class="service-grid">
-<article class="service"><span class="num">01 /</span><h3 data-i="s1">Çocuk Ortodontisi</h3><p data-i="sd1">Büyüme ve gelişim döneminde diş ve çene gelişiminin değerlendirilmesi ve uygun tedavi seçenekleri.</p></article>
-<article class="service"><span class="num">02 /</span><h3 data-i="s2">Yetişkin Ortodontisi</h3><p data-i="sd2">Yetişkin bireylerin ihtiyaçlarına göre planlanan ortodontik değerlendirme ve tedavi seçenekleri.</p></article>
-<article class="service"><span class="num">03 /</span><h3 data-i="s3">Şeffaf Plak Tedavisi</h3><p data-i="sd3">Şeffaf plaklarla dişlerin konumunun düzeltilmesine yönelik kişiye özel tedavi planlaması.</p></article>
-<article class="service"><span class="num">04 /</span><h3 data-i="s4">Sabit Diş Telleri</h3><p data-i="sd4">Farklı braket seçenekleriyle diş dizilimi ve kapanış ilişkilerinin düzenlenmesine yönelik tedaviler.</p></article>
-<article class="service"><span class="num">05 /</span><h3 data-i="s5">Çene Gelişimi</h3><p data-i="sd5">Çene gelişimi ve kapanış ilişkilerinin ortodontik açıdan değerlendirilmesi.</p></article>
-<article class="service"><span class="num">06 /</span><h3 data-i="s6">Pekiştirme Tedavisi</h3><p data-i="sd6">Ortodontik tedavi sonrasında elde edilen sonucun korunmasına yönelik takip ve pekiştirme.</p></article>
+<article class="service-card reveal">
+<img src="doctor-clinic.jpg" alt="Çocuk ortodontisi">
+<div class="inside"><span class="number">01 /</span><h3 data-i="s1">Çocuk Ortodontisi</h3><p data-i="sd1">Çocukluk döneminde diş ve çene gelişiminin değerlendirilmesi ve uygun tedavi seçenekleri.</p></div>
+</article>
+<article class="service-card reveal">
+<img src="doctor-treatment.jpg" alt="Yetişkin ortodontisi">
+<div class="inside"><span class="number">02 /</span><h3 data-i="s2">Yetişkin Ortodontisi</h3><p data-i="sd2">Yetişkinler için diş dizilimi ve kapanış problemlerine yönelik ortodontik yaklaşımlar.</p></div>
+</article>
+<article class="service-card reveal">
+<img src="treatment-team.jpg" alt="Şeffaf plak tedavisi">
+<div class="inside"><span class="number">03 /</span><h3 data-i="s3">Şeffaf Plak Tedavisi</h3><p data-i="sd3">Uygun vakalarda şeffaf plaklarla dişlerin aşamalı olarak hizalanmasına yönelik tedavi.</p></div>
+</article>
+<article class="service-card reveal">
+<img src="doctor-clinic.jpg" alt="Ortodontik tedavi">
+<div class="inside"><span class="number">04 /</span><h3 data-i="s4">Ortodontik Tedavi</h3><p data-i="sd4">Diş teli ve farklı ortodontik yöntemlerle kişiye özel tedavi planlaması.</p></div>
+</article>
+<article class="service-card reveal">
+<img src="treatment-team.jpg" alt="Çene gelişimi">
+<div class="inside"><span class="number">05 /</span><h3 data-i="s5">Çene Gelişimi</h3><p data-i="sd5">Çene ilişkilerinin ve gelişiminin değerlendirilmesine yönelik ortodontik yaklaşım.</p></div>
+</article>
+<article class="service-card reveal">
+<img src="doctor-treatment.jpg" alt="Bireysel tedavi planı">
+<div class="inside"><span class="number">06 /</span><h3 data-i="s6">Kişiye Özel Planlama</h3><p data-i="sd6">Muayene ve değerlendirme sonrasında bireysel ihtiyaçlara uygun tedavi planı.</p></div>
+</article>
 </div>
 </section>
 
-<section class="section feature reveal" id="clinic">
-<div>
-<div class="section-label" data-i="clinicLabel">KLİNİK YAKLAŞIMIMIZ</div>
-<h2 data-i="clinicTitle">Özenli değerlendirme. Kişiye özel planlama.</h2>
-<p data-i="clinicText">Ortodontik tedavi süreci, ihtiyaçların dikkatle değerlendirilmesiyle başlar. Her hastanın ağız ve diş yapısı farklıdır. Bu nedenle tedavi seçenekleri, muayene bulguları ve kişisel beklentiler doğrultusunda ele alınır.</p>
+<section class="clinic" id="clinic">
+<div class="clinic-grid">
+<div class="clinic-image reveal"><img src="clinic-exterior.jpg" alt="Antalya ortodonti kliniği"></div>
+<div class="clinic-copy reveal">
+<div class="section-label" data-i="clinicLabel">KLİNİĞİMİZ</div>
+<h2 data-i="clinicTitle">Özenli değerlendirme. Kişiye özel yaklaşım.</h2>
+<p data-i="clinicText">Ortodontik tedavi, dikkatli bir değerlendirme ve hastanın ihtiyaçlarının anlaşılmasıyla başlar. Kliniğimizde her hastanın ağız ve diş yapısı kendi özellikleri içinde ele alınır.</p>
+<div class="clinic-points">
+<div class="clinic-point"><i class="dot"></i><div><strong data-i="c1">Bireysel değerlendirme</strong><span data-i="cd1">Her hastanın ihtiyaçlarına odaklanan muayene süreci.</span></div></div>
+<div class="clinic-point"><i class="dot"></i><div><strong data-i="c2">Tedavi planlaması</strong><span data-i="cd2">Kişiye uygun seçeneklerin birlikte değerlendirilmesi.</span></div></div>
+<div class="clinic-point"><i class="dot"></i><div><strong data-i="c3">Takip süreci</strong><span data-i="cd3">Tedavi boyunca düzenli kontrol ve değerlendirme.</span></div></div>
 </div>
-<img src="doctor-clinic.jpg" alt="Dr. Selçuk Çınar klinikte">
+</div>
+</div>
 </section>
 
-<section class="section gallery reveal">
+<section class="gallery">
+<div class="center reveal">
 <div class="section-label" data-i="galleryLabel">KLİNİKTEN KARELER</div>
-<h2 data-i="galleryTitle">Kliniğimizden görüntüler</h2>
-<div class="gallery-grid">
-<img src="clinic-exterior.jpg" alt="Kliniğin bulunduğu bina">
-<img src="doctor-treatment.jpg" alt="Ortodontik tedavi">
-<img src="treatment-team.jpg" alt="Tedavi ekibi">
+<h2 data-i="galleryTitle">Kliniğimizi keşfedin.</h2>
+</div>
+<div class="gallery-grid reveal">
+<img src="clinic-exterior.jpg" alt="Klinik dış görünüm">
+<img src="doctor-clinic.jpg" alt="Klinik">
+<img src="doctor-portrait.jpg" alt="Doktor">
 </div>
 </section>
 
-<section class="section education reveal">
-<div>
-<div class="section-label" data-i="educationLabel">BİLGİLENDİRME</div>
-<h2 data-i="educationTitle">Ortodonti hakkında bilinçli kararlar</h2>
-<p data-i="educationText">Ortodonti; dişlerin dizilimi, çenelerin ilişkisi ve ağız sağlığıyla ilgili değerlendirmeleri kapsar. İlk muayenede mevcut durum incelenir ve uygun seçenekler hakkında bilgi verilir.</p>
-<div class="note" data-i="educationNote">Bu web sitesindeki bilgiler genel bilgilendirme amaçlıdır. Tanı ve tedavi planı, klinik muayene sonrasında hekim tarafından belirlenir.</div>
-</div>
-<img src="doctor-treatment.jpg" alt="Ortodonti muayenesi">
-</section>
-
-<section class="section" id="contact" style="background:#f6f5f0;min-height:130px">
-<div class="section-label" data-i="contactLabel">İLETİŞİM</div>
-<h2 data-i="contactTitle"> </h2>
-</section>
+<div id="contact" class="contact-empty"></div>
 </main>
 
 <footer>
-<div class="logo">Dr. V. Selçuk Çınar<small>ORTHODONTICS · ANTALYA</small></div>
-<p>© <span id="year"></span> Dr. V. Selçuk Çınar. <span data-i="rights">Tüm hakları saklıdır.</span></p>
+<div>© <span id="year"></span> Dr. V. Selçuk Çınar</div>
+<span data-i="footer">ORTHODONTICS · ANTALYA</span>
 </footer>
 
 <script>
 const translations={
 tr:{
-navHome:"Anasayfa",navAbout:"Doktorumuz",navServices:"Tedaviler",navClinic:"Kliniğimiz",navContact:"İletişim",
-heroEyebrow:"ANTALYA · ORTODONTİ",heroTitle:"Sağlıklı bir gülüş, özgüvenle başlar.",heroText:"Her yaşa özel ortodontik çözümler ve kişiye özel tedavi yaklaşımlarıyla gülüşünüzün doğal uyumunu keşfedin.",heroButton:"Kliniğimizi keşfedin",
-aboutLabel:"DOKTORUMUZ",aboutTitle:"Dr. V. Selçuk Çınar",aboutText:"1975 yılında Ankara'da doğdum. İlkokulu Edirne Şehit Asım İlkokulunda, ortaokul ve liseyi İstanbul Nişantaşı Anadolu Lisesinde okudum. 1993 yılında girdiğim Hacettepe Üniversitesi Diş Hekimliği Fakültesini 1998 yılında bitirdim.",aboutText2:"2000 yılında Hacettepe Üniversitesi Diş Hekimliği Fakültesi Ortodonti Anabilim Dalında başladığım ortodonti ihtisasımı 2006 yılında tamamladım. Halen Antalya'da kendi ortodonti kliniğimde çalışmaktayım.",degree:"Diş Hekimliği Mezuniyeti",specialty:"Ortodonti Uzmanlığı",
-serviceLabel:"TEDAVİ YAKLAŞIMLARIMIZ",serviceTitle:"Her gülüş için doğru yaklaşım",serviceIntro:"Ortodontik ihtiyaçlar kişiden kişiye değişir. Tedavi planı, muayene ve kişisel ihtiyaçlar doğrultusunda belirlenir.",
-s1:"Çocuk Ortodontisi",sd1:"Büyüme ve gelişim döneminde diş ve çene gelişiminin değerlendirilmesi ve uygun tedavi seçenekleri.",s2:"Yetişkin Ortodontisi",sd2:"Yetişkin bireylerin ihtiyaçlarına göre planlanan ortodontik değerlendirme ve tedavi seçenekleri.",s3:"Şeffaf Plak Tedavisi",sd3:"Şeffaf plaklarla dişlerin konumunun düzeltilmesine yönelik kişiye özel tedavi planlaması.",s4:"Sabit Diş Telleri",sd4:"Farklı braket seçenekleriyle diş dizilimi ve kapanış ilişkilerinin düzenlenmesine yönelik tedaviler.",s5:"Çene Gelişimi",sd5:"Çene gelişimi ve kapanış ilişkilerinin ortodontik açıdan değerlendirilmesi.",s6:"Pekiştirme Tedavisi",sd6:"Ortodontik tedavi sonrasında elde edilen sonucun korunmasına yönelik takip ve pekiştirme.",
-clinicLabel:"KLİNİK YAKLAŞIMIMIZ",clinicTitle:"Özenli değerlendirme. Kişiye özel planlama.",clinicText:"Ortodontik tedavi süreci, ihtiyaçların dikkatle değerlendirilmesiyle başlar. Her hastanın ağız ve diş yapısı farklıdır. Bu nedenle tedavi seçenekleri, muayene bulguları ve kişisel beklentiler doğrultusunda ele alınır.",galleryLabel:"KLİNİKTEN KARELER",galleryTitle:"Kliniğimizden görüntüler",educationLabel:"BİLGİLENDİRME",educationTitle:"Ortodonti hakkında bilinçli kararlar",educationText:"Ortodonti; dişlerin dizilimi, çenelerin ilişkisi ve ağız sağlığıyla ilgili değerlendirmeleri kapsar. İlk muayenede mevcut durum incelenir ve uygun seçenekler hakkında bilgi verilir.",educationNote:"Bu web sitesindeki bilgiler genel bilgilendirme amaçlıdır. Tanı ve tedavi planı, klinik muayene sonrasında hekim tarafından belirlenir.",contactLabel:"İLETİŞİM",contactTitle:"",rights:"Tüm hakları saklıdır."
+navAbout:"Doktorumuz",navServices:"Tedaviler",navClinic:"Kliniğimiz",navContact:"İletişim",
+heroEyebrow:"ANTALYA · ORTODONTİ",heroTitle:"Sağlıklı gülüşler, özgüvenli yarınlar.",heroText:"Modern ortodonti yaklaşımıyla kişiye özel tedavi ve sağlıklı gülüşler için profesyonel bir yolculuk.",heroButton:"Doktorumuzu tanıyın",
+aboutLabel:"DENEYİM VE UZMANLIK",aboutTitle:"Gülüşünüz için deneyim ve özen.",aboutText:"Dr. V. Selçuk Çınar, ortodonti alanındaki akademik eğitimi ve klinik deneyimiyle çocuk ve yetişkin hastalar için kişiye özel tedavi yaklaşımları sunmaktadır.",aboutText2:"1998 yılında Hacettepe Üniversitesi Diş Hekimliği Fakültesi'nden mezun olmuş, ortodonti uzmanlık eğitimini Hacettepe Üniversitesi'nde tamamlamıştır. Antalya'daki kliniğinde çalışmalarını sürdürmektedir.",
+stat1:"Diş hekimliği mezuniyeti",stat2:"Uzmanlık eğitimi",stat3:"Kliniğimiz",serviceLabel:"TEDAVİ YAKLAŞIMIMIZ",serviceTitle:"Her gülüş kendine özgüdür.",serviceIntro:"Ortodontik değerlendirme, ihtiyaçların anlaşılması ve kişiye özel tedavi planlamasıyla başlar.",
+s1:"Çocuk Ortodontisi",sd1:"Çocukluk döneminde diş ve çene gelişiminin değerlendirilmesi ve uygun tedavi seçenekleri.",s2:"Yetişkin Ortodontisi",sd2:"Yetişkinler için diş dizilimi ve kapanış problemlerine yönelik ortodontik yaklaşımlar.",s3:"Şeffaf Plak Tedavisi",sd3:"Uygun vakalarda şeffaf plaklarla dişlerin aşamalı olarak hizalanmasına yönelik tedavi.",s4:"Ortodontik Tedavi",sd4:"Diş teli ve farklı ortodontik yöntemlerle kişiye özel tedavi planlaması.",s5:"Çene Gelişimi",sd5:"Çene ilişkilerinin ve gelişiminin değerlendirilmesine yönelik ortodontik yaklaşım.",s6:"Kişiye Özel Planlama",sd6:"Muayene ve değerlendirme sonrasında bireysel ihtiyaçlara uygun tedavi planı.",
+clinicLabel:"KLİNİĞİMİZ",clinicTitle:"Özenli değerlendirme. Kişiye özel yaklaşım.",clinicText:"Ortodontik tedavi, dikkatli bir değerlendirme ve hastanın ihtiyaçlarının anlaşılmasıyla başlar. Kliniğimizde her hastanın ağız ve diş yapısı kendi özellikleri içinde ele alınır.",c1:"Bireysel değerlendirme",cd1:"Her hastanın ihtiyaçlarına odaklanan muayene süreci.",c2:"Tedavi planlaması",cd2:"Kişiye uygun seçeneklerin birlikte değerlendirilmesi.",c3:"Takip süreci",cd3:"Tedavi boyunca düzenli kontrol ve değerlendirme.",galleryLabel:"KLİNİKTEN KARELER",galleryTitle:"Kliniğimizi keşfedin.",footer:"ORTHODONTICS · ANTALYA"
 },
 en:{
-navHome:"Home",navAbout:"The Doctor",navServices:"Treatments",navClinic:"Our Clinic",navContact:"Contact",
-heroEyebrow:"ANTALYA · ORTHODONTICS",heroTitle:"A healthy smile begins with confidence.",heroText:"Discover the natural harmony of your smile with orthodontic options for different ages and individual treatment planning.",heroButton:"Discover our clinic",
-aboutLabel:"THE DOCTOR",aboutTitle:"Dr. V. Selçuk Çınar",aboutText:"I was born in Ankara in 1975. I attended Şehit Asım Primary School in Edirne and Nişantaşı Anatolian High School in Istanbul. I graduated from Hacettepe University Faculty of Dentistry in 1998.",aboutText2:"I began my orthodontic specialization at Hacettepe University in 2000 and completed it in 2006. I currently work at my own orthodontic clinic in Antalya.",degree:"Dentistry Graduation",specialty:"Orthodontic Specialization",
-serviceLabel:"OUR TREATMENT APPROACH",serviceTitle:"The right approach for every smile",serviceIntro:"Orthodontic needs differ from person to person. Treatment planning is based on examination and individual needs.",
-s1:"Children's Orthodontics",sd1:"Assessment of dental and jaw development during childhood and suitable treatment options.",s2:"Adult Orthodontics",sd2:"Orthodontic assessment and treatment options planned around the needs of adult patients.",s3:"Clear Aligners",sd3:"Individual treatment planning aimed at adjusting tooth position with clear aligners.",s4:"Fixed Braces",sd4:"Treatment options using different bracket systems to address tooth alignment and bite relationships.",s5:"Jaw Development",sd5:"Orthodontic assessment of jaw development and bite relationships.",s6:"Retention",sd6:"Follow-up and retention options to help maintain results after orthodontic treatment.",
-clinicLabel:"OUR APPROACH",clinicTitle:"Careful assessment. Individual planning.",clinicText:"Orthodontic care begins with a careful assessment of individual needs. Every patient's dental structure is different, so treatment options are considered in light of examination findings and personal expectations.",galleryLabel:"A LOOK INSIDE",galleryTitle:"Scenes from our clinic",educationLabel:"PATIENT INFORMATION",educationTitle:"Making informed decisions about orthodontics",educationText:"Orthodontics involves the assessment of tooth alignment, jaw relationships and oral health. During an initial examination, the current condition is evaluated and suitable options are discussed.",educationNote:"The information on this website is for general informational purposes only. Diagnosis and treatment planning are determined by the doctor following a clinical examination.",contactLabel:"CONTACT",contactTitle:"",rights:"All rights reserved."
+navAbout:"Our Doctor",navServices:"Treatments",navClinic:"Our Clinic",navContact:"Contact",
+heroEyebrow:"ANTALYA · ORTHODONTICS",heroTitle:"Healthy smiles. Confident futures.",heroText:"A professional journey towards healthy smiles through modern, personalised orthodontic care.",heroButton:"Meet our doctor",
+aboutLabel:"EXPERIENCE & EXPERTISE",aboutTitle:"Experience and care for your smile.",aboutText:"Dr. V. Selçuk Çınar offers personalised orthodontic approaches for children and adults, supported by academic education and clinical experience.",aboutText2:"He graduated from Hacettepe University Faculty of Dentistry in 1998 and completed his orthodontic specialty training at Hacettepe University. He continues his practice at his clinic in Antalya.",
+stat1:"Dental graduation",stat2:"Specialty training",stat3:"Our clinic",serviceLabel:"OUR TREATMENT APPROACH",serviceTitle:"Every smile is unique.",serviceIntro:"Orthodontic care begins with understanding individual needs and creating a personalised treatment plan.",
+s1:"Children's Orthodontics",sd1:"Assessment of dental and jaw development during childhood and suitable treatment options.",s2:"Adult Orthodontics",sd2:"Orthodontic approaches for tooth alignment and bite concerns in adults.",s3:"Clear Aligner Treatment",sd3:"Treatment using clear aligners to gradually align teeth in suitable cases.",s4:"Orthodontic Treatment",sd4:"Personalised treatment planning using braces and different orthodontic methods.",s5:"Jaw Development",sd5:"Orthodontic assessment of jaw relationships and development.",s6:"Personalised Planning",sd6:"A treatment plan tailored to individual needs following examination and assessment.",
+clinicLabel:"OUR CLINIC",clinicTitle:"Careful assessment. Individual planning.",clinicText:"Orthodontic care begins with a careful assessment and understanding each patient's needs. Every patient's dental structure is considered individually.",c1:"Individual assessment",cd1:"An examination focused on each patient's needs.",c2:"Treatment planning",cd2:"Considering suitable options for each individual.",c3:"Ongoing follow-up",cd3:"Regular checks and evaluation throughout treatment.",galleryLabel:"A LOOK INSIDE",galleryTitle:"Discover our clinic.",footer:"ORTHODONTICS · ANTALYA"
 },
 ru:{
-navHome:"Главная",navAbout:"Врач",navServices:"Лечение",navClinic:"Клиника",navContact:"Контакты",
-heroEyebrow:"АНТАЛЬЯ · ОРТОДОНТИЯ",heroTitle:"Здоровая улыбка начинается с уверенности.",heroText:"Откройте естественную гармонию своей улыбки благодаря индивидуальному ортодонтическому подходу для разных возрастов.",heroButton:"О клинике",
-aboutLabel:"НАШ ВРАЧ",aboutTitle:"Д-р В. Сельчук Чынар",aboutText:"Я родился в Анкаре в 1975 году. Учился в начальной школе Şehit Asım в Эдирне и в лицее Nişantaşı Anadolu в Стамбуле. В 1998 году окончил стоматологический факультет Университета Хаджеттепе.",aboutText2:"В 2000 году начал специализацию по ортодонтии в Университете Хаджеттепе и завершил её в 2006 году. В настоящее время работаю в собственной ортодонтической клинике в Анталье.",degree:"Окончание стоматологического факультета",specialty:"Специализация по ортодонтии",
-serviceLabel:"НАШИ МЕТОДЫ ЛЕЧЕНИЯ",serviceTitle:"Индивидуальный подход к каждой улыбке",serviceIntro:"Потребности в ортодонтическом лечении у всех разные. План лечения определяется после осмотра с учётом индивидуальных особенностей.",
-s1:"Детская ортодонтия",sd1:"Оценка развития зубов и челюстей в период роста и подходящие варианты лечения.",s2:"Ортодонтия для взрослых",sd2:"Ортодонтическое обследование и варианты лечения с учётом потребностей взрослых пациентов.",s3:"Прозрачные элайнеры",sd3:"Индивидуальное планирование лечения с использованием прозрачных элайнеров.",s4:"Брекет-системы",sd4:"Варианты лечения с различными брекет-системами для коррекции положения зубов и прикуса.",s5:"Развитие челюсти",sd5:"Ортодонтическая оценка развития челюстей и прикуса.",s6:"Ретенционный период",sd6:"Наблюдение и ретенционные решения для сохранения результата после лечения.",
-clinicLabel:"НАШ ПОДХОД",clinicTitle:"Внимательное обследование. Индивидуальный план.",clinicText:"Ортодонтическое лечение начинается с внимательной оценки индивидуальных потребностей. Строение зубов у каждого пациента отличается, поэтому варианты лечения рассматриваются с учётом результатов осмотра и ожиданий пациента.",galleryLabel:"ФОТОГАЛЕРЕЯ",galleryTitle:"Наша клиника",educationLabel:"ИНФОРМАЦИЯ",educationTitle:"Осознанный выбор ортодонтического лечения",educationText:"Ортодонтия включает оценку положения зубов, соотношения челюстей и здоровья полости рта. Во время первичного осмотра оценивается состояние и обсуждаются возможные варианты.",educationNote:"Информация на сайте носит общий ознакомительный характер. Диагноз и план лечения определяются врачом после клинического осмотра.",contactLabel:"КОНТАКТЫ",contactTitle:"",rights:"Все права защищены."
+navAbout:"Наш врач",navServices:"Лечение",navClinic:"Клиника",navContact:"Контакты",
+heroEyebrow:"АНТАЛЬЯ · ОРТОДОНТИЯ",heroTitle:"Здоровая улыбка — уверенность в будущем.",heroText:"Профессиональный подход к здоровой улыбке с помощью современной индивидуальной ортодонтии.",heroButton:"Познакомьтесь с врачом",
+aboutLabel:"ОПЫТ И КВАЛИФИКАЦИЯ",aboutTitle:"Опыт и забота о вашей улыбке.",aboutText:"Доктор В. Сельчук Чынар предлагает индивидуальные ортодонтические решения для детей и взрослых, опираясь на академическое образование и клинический опыт.",aboutText2:"В 1998 году окончил стоматологический факультет Университета Хаджеттепе. Специализацию по ортодонтии прошёл в Университете Хаджеттепе. Продолжает практику в собственной клинике в Анталье.",
+stat1:"Окончание стоматологии",stat2:"Специализация",stat3:"Наша клиника",serviceLabel:"НАШ ПОДХОД",serviceTitle:"Каждая улыбка уникальна.",serviceIntro:"Ортодонтическое лечение начинается с оценки индивидуальных потребностей и составления плана.",
+s1:"Детская ортодонтия",sd1:"Оценка развития зубов и челюстей в детском возрасте и подходящие варианты лечения.",s2:"Ортодонтия для взрослых",sd2:"Ортодонтические методы для коррекции положения зубов и прикуса у взрослых.",s3:"Лечение элайнерами",sd3:"Постепенное выравнивание зубов прозрачными капами в подходящих случаях.",s4:"Ортодонтическое лечение",sd4:"Индивидуальный план лечения с использованием брекетов и других методов.",s5:"Развитие челюсти",sd5:"Ортодонтическая оценка положения и развития челюстей.",s6:"Индивидуальный план",sd6:"План лечения с учётом индивидуальных потребностей после осмотра.",
+clinicLabel:"НАША КЛИНИКА",clinicTitle:"Внимательное обследование. Индивидуальный план.",clinicText:"Ортодонтическое лечение начинается с тщательного обследования и понимания потребностей пациента. Каждый случай рассматривается индивидуально.",c1:"Индивидуальная оценка",cd1:"Обследование с учётом потребностей каждого пациента.",c2:"Планирование лечения",cd2:"Совместный выбор подходящих вариантов лечения.",c3:"Наблюдение",cd3:"Регулярный контроль и оценка на протяжении лечения.",galleryLabel:"ФОТОГАЛЕРЕЯ",galleryTitle:"Познакомьтесь с нашей клиникой.",footer:"ОРТОДОНТИЯ · АНТАЛЬЯ"
 },
 de:{
-navHome:"Startseite",navAbout:"Der Arzt",navServices:"Behandlungen",navClinic:"Unsere Praxis",navContact:"Kontakt",
-heroEyebrow:"ANTALYA · KIEFERORTHOPÄDIE",heroTitle:"Ein gesundes Lächeln beginnt mit Selbstvertrauen.",heroText:"Entdecken Sie die natürliche Harmonie Ihres Lächelns mit individuellen kieferorthopädischen Behandlungsmöglichkeiten für jedes Alter.",heroButton:"Unsere Praxis entdecken",
-aboutLabel:"UNSER ARZT",aboutTitle:"Dr. V. Selçuk Çınar",aboutText:"Ich wurde 1975 in Ankara geboren. Ich besuchte die Şehit-Asım-Grundschule in Edirne und das Nişantaşı Anadolu Gymnasium in Istanbul. 1998 schloss ich mein Studium an der zahnmedizinischen Fakultät der Hacettepe-Universität ab.",aboutText2:"Im Jahr 2000 begann ich meine kieferorthopädische Fachausbildung an der Hacettepe-Universität und schloss sie 2006 ab. Derzeit arbeite ich in meiner eigenen kieferorthopädischen Praxis in Antalya.",degree:"Abschluss Zahnmedizin",specialty:"Fachausbildung Kieferorthopädie",
-serviceLabel:"UNSERE BEHANDLUNGSANSÄTZE",serviceTitle:"Der passende Ansatz für jedes Lächeln",serviceIntro:"Kieferorthopädische Bedürfnisse sind individuell verschieden. Der Behandlungsplan richtet sich nach Untersuchung und persönlichen Bedürfnissen.",
-s1:"Kinderkieferorthopädie",sd1:"Beurteilung der Zahn- und Kieferentwicklung während des Wachstums sowie geeignete Behandlungsmöglichkeiten.",s2:"Kieferorthopädie für Erwachsene",sd2:"Untersuchung und Behandlungsmöglichkeiten, abgestimmt auf die Bedürfnisse erwachsener Patienten.",s3:"Transparente Zahnschienen",sd3:"Individuelle Behandlungsplanung zur Zahnkorrektur mit transparenten Alignern.",s4:"Feste Zahnspangen",sd4:"Behandlungsmöglichkeiten mit verschiedenen Bracketsystemen zur Korrektur von Zahnstellung und Biss.",s5:"Kieferentwicklung",sd5:"Kieferorthopädische Beurteilung der Kieferentwicklung und Bissverhältnisse.",s6:"Retentionsbehandlung",sd6:"Nachsorge und Retentionsmöglichkeiten zur Stabilisierung des Behandlungsergebnisses.",
-clinicLabel:"UNSER ANSATZ",clinicTitle:"Sorgfältige Untersuchung. Individuelle Planung.",clinicText:"Eine kieferorthopädische Behandlung beginnt mit einer sorgfältigen Beurteilung der individuellen Bedürfnisse. Da jeder Patient eine andere Zahnstruktur hat, werden die Behandlungsmöglichkeiten anhand der Untersuchung und der persönlichen Erwartungen besprochen.",galleryLabel:"EINBLICKE",galleryTitle:"Einblicke in unsere Praxis",educationLabel:"INFORMATIONEN",educationTitle:"Informierte Entscheidungen zur Kieferorthopädie",educationText:"Die Kieferorthopädie umfasst die Beurteilung der Zahnstellung, der Kieferrelationen und der Mundgesundheit. Bei der Erstuntersuchung wird die aktuelle Situation beurteilt und geeignete Möglichkeiten werden besprochen.",educationNote:"Die Informationen auf dieser Website dienen nur der allgemeinen Information. Diagnose und Behandlungsplanung erfolgen durch den Arzt nach einer klinischen Untersuchung.",contactLabel:"KONTAKT",contactTitle:"",rights:"Alle Rechte vorbehalten."
+navAbout:"Unser Arzt",navServices:"Behandlungen",navClinic:"Unsere Praxis",navContact:"Kontakt",
+heroEyebrow:"ANTALYA · KIEFERORTHOPÄDIE",heroTitle:"Gesunde Lächeln. Selbstbewusste Zukunft.",heroText:"Ein professioneller Weg zu einem gesunden Lächeln durch moderne, individuelle kieferorthopädische Behandlung.",heroButton:"Lernen Sie unseren Arzt kennen",
+aboutLabel:"ERFAHRUNG & KOMPETENZ",aboutTitle:"Erfahrung und Sorgfalt für Ihr Lächeln.",aboutText:"Dr. V. Selçuk Çınar bietet individuelle kieferorthopädische Behandlungsansätze für Kinder und Erwachsene, gestützt auf akademische Ausbildung und klinische Erfahrung.",aboutText2:"Er schloss 1998 sein Studium an der zahnmedizinischen Fakultät der Hacettepe-Universität ab und absolvierte dort seine Facharztausbildung in Kieferorthopädie. Er praktiziert in seiner eigenen Praxis in Antalya.",
+stat1:"Zahnmedizinstudium",stat2:"Facharztausbildung",stat3:"Unsere Praxis",serviceLabel:"UNSER BEHANDLUNGSANSATZ",serviceTitle:"Jedes Lächeln ist einzigartig.",serviceIntro:"Eine kieferorthopädische Behandlung beginnt mit einer sorgfältigen Untersuchung und einem individuellen Behandlungsplan.",
+s1:"Kinderkieferorthopädie",sd1:"Beurteilung der Zahn- und Kieferentwicklung im Kindesalter und geeignete Behandlungsmöglichkeiten.",s2:"Kieferorthopädie für Erwachsene",sd2:"Kieferorthopädische Ansätze zur Korrektur von Zahnstellung und Biss bei Erwachsenen.",s3:"Aligner-Behandlung",sd3:"Schrittweise Zahnkorrektur mit transparenten Zahnschienen in geeigneten Fällen.",s4:"Kieferorthopädische Behandlung",sd4:"Individuelle Behandlungsplanung mit Zahnspangen und verschiedenen Methoden.",s5:"Kieferentwicklung",sd5:"Kieferorthopädische Beurteilung der Kieferstellung und -entwicklung.",s6:"Individuelle Planung",sd6:"Ein auf die persönlichen Bedürfnisse abgestimmter Behandlungsplan nach der Untersuchung.",
+clinicLabel:"UNSERE PRAXIS",clinicTitle:"Sorgfältige Untersuchung. Individuelle Planung.",clinicText:"Eine kieferorthopädische Behandlung beginnt mit einer sorgfältigen Untersuchung und dem Verständnis der Bedürfnisse des Patienten. Jeder Fall wird individuell betrachtet.",c1:"Individuelle Untersuchung",cd1:"Eine Untersuchung, die auf die Bedürfnisse jedes Patienten eingeht.",c2:"Behandlungsplanung",cd2:"Gemeinsame Bewertung geeigneter Behandlungsmöglichkeiten.",c3:"Nachsorge",cd3:"Regelmäßige Kontrollen und Bewertungen während der Behandlung.",galleryLabel:"EINBLICKE IN DIE PRAXIS",galleryTitle:"Entdecken Sie unsere Praxis.",footer:"KIEFERORTHOPÄDIE · ANTALYA"
 }
 };
 function setLanguage(lang){
 document.documentElement.lang=lang;
 document.querySelectorAll("[data-i]").forEach(el=>{
 const key=el.dataset.i;
-if(translations[lang][key]!==undefined)el.textContent=translations[lang][key];
+if(translations[lang][key])el.textContent=translations[lang][key];
 });
+document.getElementById("language").value=lang;
 }
 document.getElementById("language").addEventListener("change",e=>setLanguage(e.target.value));
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
+document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open")));
 document.getElementById("year").textContent=new Date().getFullYear();
 const observer=new IntersectionObserver(entries=>{
 entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}});
